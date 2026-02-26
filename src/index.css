@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@import "flowbite-react/plugin/tailwindcss";
+@source "../.flowbite-react/class-list.json";
+
+@utility container {
+  margin: auto;
+  @media (width >= 80rem) {
+    max-width: 70rem;
+  }
+  @media (width >= 96rem;) {
+    max-width: 70rem;
+  }
+}
